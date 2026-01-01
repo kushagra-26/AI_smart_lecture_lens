@@ -1,0 +1,78 @@
+Step-by-Step Procedure for 3x3
+Matrix Multiplication
+
+Introduction to Matrices
+Definition of a matrix
+*Explanation of a 3x3 matrix
+*Example of a 3x3 matrix:
+G11 412 413
+A= (: a22 =
+431 432 433
+
+Introduction to Matrix Multiplication
+* General rule for matrix multiplication
+* Conditions for matrix multiplication (number of columns in the first
+matrix must equal the number of rows in the second matrix)
+
+Step-by-Step Multiplication Process
+* Outline of the process:
+Multiply elements and sum for each element of the resulting matrix
+* The resulting matrix element Cij is found by summing the products of
+the elements of the i-th row of the first matrix and the j-th column of
+the second matrix
+
+Example Matrices
+* Provide two example 3x3 matrices for multiplication:
+1 2 3 9 8 7
+A={4 5 6), B={6 5 4
+7 8 9 3 2 1
+
+Calculating the First Element
+Show the calculation for the first element C11 :
+Cy = (1* 9) + (2 *6) + (3 *3) =9 4+ 1249 =30
+(: 2 ) (: 8
+A={(4 5 6], B=[6 5 4
+789 3.21
+
+Calculating the Second Element
+Show the calculation for the second element C12:
+Cig = (1 * 8) + (2* 5) + (3 * 2) =84+104+6= 24
+(: 2 ) (: 8 ,
+A=|4 5 6], B=|65 4
+78 9 3.2 1
+
+Calculating the Third Element
+Show the calculation for the third element C13:
+cg = (1* 7) + (2*4) + (3*1)=74+8+4+3=18
+(: 2 ) (: 8 )
+A={4 5 6], B=|6 5 4
+7 8 9 3.21
+
+Continuing with the Rest of the Elements
+* Similarly we have calculated the the remaining elements
+C21, C22,C23 C31,C32,C33
+C21 = 84: {(4*9 + 5*6 + 6*3 ) = 36 + 30 +18}
+C22 = 69 : {(4*8+5*5 +6 * 2)=32+25+12}
+C23 = 54: {(4*7 +5*4 + 6*1) = 28+ 20+ 6}
+C31 = 138 : {(7*9 + 8*6 + 9*3) = 63 + 48 + 27}
+C32 =114 : {(7*8 + 8*5 + 9*2) =56 +40 + 18}
+C33 = 90 : {(7*7 + 8*4+9*1) =49 + 32 +9} 1 (: ; :). _ (: ; )
+78 9 3.21
+
+Resulting Matrix
+* Show the resulting matrix after all calculations:
+30 24 18
+C= | 84 69 54
+138 114 90
+
+Conclusion
+123 | 4
+AB = x |3 -1
+3 10 2 -3
+2x3 sated .
+1x1 2x34+3x2 14x4+2x(-1)+3x(-3)
+3x14 1x3+0x2 3x4+41x(-1)+0x(-3)
+13 -7 In the multiplication of two matrices, the order of the
+= resultant matrix is such that the number of rows is
+6 411 equal to the first matrix, and the number of columns is
+2x2 equal to the second matrix.
